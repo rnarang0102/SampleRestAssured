@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-29T18:12:11 IST" name="My Rest API Smart Suite" finished-at="2025-09-29T18:12:15 IST" duration-ms="4547">
+    <groups>
+    </groups>
+    <test started-at="2025-09-29T18:12:11 IST" name="Api Testing" finished-at="2025-09-29T18:12:15 IST" duration-ms="4547">
+      <class name="api.AddUser">
+        <test-method signature="addProduct(java.lang.String,model.Data)[pri:0, instance:api.AddUser@30ee2816]" started-at="2025-09-29T18:12:11 IST" name="addProduct" data-provider="addProduct" finished-at="2025-09-29T18:12:12 IST" duration-ms="1731" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Richa]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[model.Data@49e5f737]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method signature="getProduct()[pri:-5, instance:api.AddUser@30ee2816]" started-at="2025-09-29T18:12:12 IST" name="getProduct" finished-at="2025-09-29T18:12:13 IST" depends-on-methods="api.AddUser.addProduct" duration-ms="791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProduct -->
+        <test-method signature="updateProduct(java.lang.String,model.Data)[pri:0, instance:api.AddUser@30ee2816]" started-at="2025-09-29T18:12:13 IST" name="updateProduct" data-provider="updateProduct" finished-at="2025-09-29T18:12:14 IST" depends-on-methods="api.AddUser.addProduct" duration-ms="658" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Shubham]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[model.Data@9687f55]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProduct -->
+        <test-method signature="patchProduct(java.lang.String)[pri:1, instance:api.AddUser@30ee2816]" started-at="2025-09-29T18:12:14 IST" name="patchProduct" data-provider="patchProduct" finished-at="2025-09-29T18:12:14 IST" depends-on-methods="api.AddUser.addProduct" duration-ms="685" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tytytytytyt8]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- patchProduct -->
+        <test-method signature="deleteProduct()[pri:2, instance:api.AddUser@30ee2816]" started-at="2025-09-29T18:12:14 IST" name="deleteProduct" finished-at="2025-09-29T18:12:15 IST" depends-on-methods="api.AddUser.addProduct" duration-ms="650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteProduct -->
+      </class> <!-- api.AddUser -->
+    </test> <!-- Api Testing -->
+  </suite> <!-- My Rest API Smart Suite -->
+</testng-results>
